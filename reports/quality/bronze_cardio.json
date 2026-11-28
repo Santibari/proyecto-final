@@ -1,0 +1,24 @@
+{
+  "dataset": "cardio",
+  "layer": "bronze",
+  "rows": 70000,
+  "columns": 12,
+  "nulls": {
+    "age": 0,
+    "gender": 0,
+    "height": 0,
+    "weight": 0,
+    "ap_hi": 0,
+    "ap_lo": 0,
+    "cholesterol": 0,
+    "gluc": 0,
+    "smoke": 0,
+    "alco": 0,
+    "active": 0,
+    "target": 0
+  },
+  "target_distribution": {
+    "0": 35021,
+    "1": 34979
+  }
+}

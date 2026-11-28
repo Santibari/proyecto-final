@@ -1,0 +1,41 @@
+{
+  "dataset": "hungarian",
+  "layer": "gold",
+  "rows": 293,
+  "columns": 14,
+  "nulls": {
+    "age": 0,
+    "sex": 0,
+    "trestbps": 0,
+    "chol": 0,
+    "fbs": 0,
+    "thalach": 0,
+    "exang": 0,
+    "oldpeak": 0,
+    "cp_2": 0,
+    "cp_3": 0,
+    "cp_4": 0,
+    "restecg_1": 0,
+    "restecg_2": 0,
+    "target": 0
+  },
+  "target_distribution": {
+    "0": 187,
+    "1": 106
+  },
+  "features": [
+    "age",
+    "sex",
+    "trestbps",
+    "chol",
+    "fbs",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "cp_2",
+    "cp_3",
+    "cp_4",
+    "restecg_1",
+    "restecg_2"
+  ]
+}

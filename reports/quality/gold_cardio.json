@@ -1,0 +1,41 @@
+{
+  "dataset": "cardio",
+  "layer": "gold",
+  "rows": 68591,
+  "columns": 14,
+  "nulls": {
+    "age": 0,
+    "gender_m": 0,
+    "height": 0,
+    "weight": 0,
+    "bmi": 0,
+    "ap_hi": 0,
+    "ap_lo": 0,
+    "pulse_pressure": 0,
+    "cholesterol": 0,
+    "gluc": 0,
+    "smoke": 0,
+    "alco": 0,
+    "active": 0,
+    "target": 0
+  },
+  "target_distribution": {
+    "0": 34653,
+    "1": 33938
+  },
+  "features": [
+    "age",
+    "gender_m",
+    "height",
+    "weight",
+    "bmi",
+    "ap_hi",
+    "ap_lo",
+    "pulse_pressure",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ]
+}

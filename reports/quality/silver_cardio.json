@@ -1,0 +1,36 @@
+{
+  "dataset": "cardio",
+  "layer": "silver",
+  "rows": 68591,
+  "columns": 12,
+  "nulls": {
+    "age": 0,
+    "gender": 0,
+    "height": 0,
+    "weight": 0,
+    "ap_hi": 0,
+    "ap_lo": 0,
+    "cholesterol": 0,
+    "gluc": 0,
+    "smoke": 0,
+    "alco": 0,
+    "active": 0,
+    "target": 0
+  },
+  "target_distribution": {
+    "0": 34653,
+    "1": 33938
+  },
+  "limpieza": {
+    "filas_eliminadas": {
+      "duplicados": 24,
+      "ap_hi fuera de [70, 250]": 229,
+      "ap_lo fuera de [40, 200]": 997,
+      "height fuera de [120, 220]": 50,
+      "weight fuera de [30, 200]": 6,
+      "diastólica >= sistólica": 103
+    },
+    "columnas_descartadas": [],
+    "imputacion": {}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "dataset": "hungarian",
+  "layer": "bronze",
+  "rows": 294,
+  "columns": 14,
+  "nulls": {
+    "age": 0,
+    "sex": 0,
+    "cp": 0,
+    "trestbps": 1,
+    "chol": 23,
+    "fbs": 8,
+    "restecg": 1,
+    "thalach": 1,
+    "exang": 1,
+    "oldpeak": 0,
+    "slope": 190,
+    "ca": 290,
+    "thal": 266,
+    "target": 0
+  },
+  "target_distribution": {
+    "0": 188,
+    "1": 37,
+    "2": 26,
+    "3": 28,
+    "4": 15
+  }
+}

@@ -1,0 +1,5 @@
+NAME                             IMAGE                                                                     COMMAND                  SERVICE          CREATED          STATUS                      PORTS
+heart-bigdata-dashboard-1        sha256:348fbd7adc711796519457b319955e773809d7f1dec30eb4f2c010f685499d23   "streamlit run dashb…"   dashboard        45 minutes ago   Up 45 minutes               0.0.0.0:8501->8501/tcp, [::]:8501->8501/tcp
+heart-bigdata-mlflow-1           ghcr.io/mlflow/mlflow:v2.17.2                                             "mlflow server --hos…"   mlflow           52 minutes ago   Up 52 minutes (healthy)     0.0.0.0:5000->5000/tcp, [::]:5000->5000/tcp
+heart-bigdata-pipeline-1         sha256:348fbd7adc711796519457b319955e773809d7f1dec30eb4f2c010f685499d23   "python -m src.flow"     pipeline         52 minutes ago   Exited (0) 39 minutes ago   
+heart-bigdata-prefect-server-1   prefecthq/prefect:3.1.15-python3.11                                       "/usr/bin/tini -g --…"   prefect-server   52 minutes ago   Up 52 minutes (healthy)     0.0.0.0:4200->4200/tcp, [::]:4200->4200/tcp

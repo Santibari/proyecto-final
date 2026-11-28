@@ -1,0 +1,14 @@
+dataset,model,feature,mean_abs_shap
+cardio,xgboost,ap_hi,0.65343624
+cardio,xgboost,age,0.27048445
+cardio,xgboost,cholesterol,0.1743034
+cardio,xgboost,ap_lo,0.15010798
+cardio,xgboost,pulse_pressure,0.10743842
+cardio,xgboost,bmi,0.057245385
+cardio,xgboost,active,0.051885508
+cardio,xgboost,weight,0.0490304
+cardio,xgboost,gluc,0.027849369
+cardio,xgboost,smoke,0.019977871
+cardio,xgboost,alco,0.012531326
+cardio,xgboost,height,0.011327733
+cardio,xgboost,gender_m,0.009190277

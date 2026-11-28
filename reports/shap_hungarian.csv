@@ -1,0 +1,14 @@
+dataset,model,feature,mean_abs_shap
+hungarian,random_forest,exang,0.0893936200497679
+hungarian,random_forest,cp_4,0.0819071526845228
+hungarian,random_forest,oldpeak,0.07090277939883573
+hungarian,random_forest,cp_2,0.06113516682218526
+hungarian,random_forest,thalach,0.02225784807006886
+hungarian,random_forest,chol,0.02178035765293051
+hungarian,random_forest,sex,0.01530908328109576
+hungarian,random_forest,age,0.009211240916551127
+hungarian,random_forest,cp_3,0.006758093029907857
+hungarian,random_forest,trestbps,0.004381784957981759
+hungarian,random_forest,restecg_1,0.0011019795117047557
+hungarian,random_forest,fbs,0.0004996011629353263
+hungarian,random_forest,restecg_2,0.0

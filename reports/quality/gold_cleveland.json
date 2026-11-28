@@ -1,0 +1,51 @@
+{
+  "dataset": "cleveland",
+  "layer": "gold",
+  "rows": 303,
+  "columns": 19,
+  "nulls": {
+    "age": 0,
+    "sex": 0,
+    "trestbps": 0,
+    "chol": 0,
+    "fbs": 0,
+    "thalach": 0,
+    "exang": 0,
+    "oldpeak": 0,
+    "ca": 0,
+    "cp_2": 0,
+    "cp_3": 0,
+    "cp_4": 0,
+    "restecg_1": 0,
+    "restecg_2": 0,
+    "slope_2": 0,
+    "slope_3": 0,
+    "thal_6": 0,
+    "thal_7": 0,
+    "target": 0
+  },
+  "target_distribution": {
+    "0": 164,
+    "1": 139
+  },
+  "features": [
+    "age",
+    "sex",
+    "trestbps",
+    "chol",
+    "fbs",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "ca",
+    "cp_2",
+    "cp_3",
+    "cp_4",
+    "restecg_1",
+    "restecg_2",
+    "slope_2",
+    "slope_3",
+    "thal_6",
+    "thal_7"
+  ]
+}

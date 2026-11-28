@@ -1,0 +1,168 @@
+[
+  {
+    "started_at": "2026-11-28T01:21:11.246206+00:00",
+    "total_seconds": 372.3,
+    "stages": [
+      {
+        "stage": "1_ingesta",
+        "dataset": "cardio",
+        "seconds": 18.48,
+        "rows": 70000,
+        "status": "ok"
+      },
+      {
+        "stage": "2_limpieza",
+        "dataset": "cardio",
+        "seconds": 10.69,
+        "rows": 68591,
+        "status": "ok"
+      },
+      {
+        "stage": "3_features",
+        "dataset": "cardio",
+        "seconds": 3.64,
+        "rows": 68591,
+        "status": "ok"
+      },
+      {
+        "stage": "1_ingesta",
+        "dataset": "cleveland",
+        "seconds": 3.18,
+        "rows": 303,
+        "status": "ok"
+      },
+      {
+        "stage": "2_limpieza",
+        "dataset": "cleveland",
+        "seconds": 10.39,
+        "rows": 303,
+        "status": "ok"
+      },
+      {
+        "stage": "3_features",
+        "dataset": "cleveland",
+        "seconds": 2.63,
+        "rows": 303,
+        "status": "ok"
+      },
+      {
+        "stage": "1_ingesta",
+        "dataset": "hungarian",
+        "seconds": 2.44,
+        "rows": 294,
+        "status": "ok"
+      },
+      {
+        "stage": "2_limpieza",
+        "dataset": "hungarian",
+        "seconds": 10.74,
+        "rows": 293,
+        "status": "ok"
+      },
+      {
+        "stage": "3_features",
+        "dataset": "hungarian",
+        "seconds": 2.42,
+        "rows": 293,
+        "status": "ok"
+      },
+      {
+        "stage": "4_modelado",
+        "dataset": null,
+        "seconds": 289.17,
+        "rows": 12,
+        "status": "ok"
+      },
+      {
+        "stage": "5_evaluacion",
+        "dataset": null,
+        "seconds": 14.22,
+        "rows": null,
+        "status": "ok"
+      }
+    ]
+  },
+  {
+    "started_at": "2026-11-28T01:28:10.719123+00:00",
+    "total_seconds": 310.0,
+    "stages": [
+      {
+        "stage": "1_ingesta",
+        "dataset": "cardio",
+        "seconds": 18.85,
+        "rows": 70000,
+        "status": "ok"
+      },
+      {
+        "stage": "2_limpieza",
+        "dataset": "cardio",
+        "seconds": 11.91,
+        "rows": 68591,
+        "status": "ok"
+      },
+      {
+        "stage": "3_features",
+        "dataset": "cardio",
+        "seconds": 4.11,
+        "rows": 68591,
+        "status": "ok"
+      },
+      {
+        "stage": "1_ingesta",
+        "dataset": "cleveland",
+        "seconds": 3.46,
+        "rows": 303,
+        "status": "ok"
+      },
+      {
+        "stage": "2_limpieza",
+        "dataset": "cleveland",
+        "seconds": 10.87,
+        "rows": 303,
+        "status": "ok"
+      },
+      {
+        "stage": "3_features",
+        "dataset": "cleveland",
+        "seconds": 2.73,
+        "rows": 303,
+        "status": "ok"
+      },
+      {
+        "stage": "1_ingesta",
+        "dataset": "hungarian",
+        "seconds": 2.43,
+        "rows": 294,
+        "status": "ok"
+      },
+      {
+        "stage": "2_limpieza",
+        "dataset": "hungarian",
+        "seconds": 11.53,
+        "rows": 293,
+        "status": "ok"
+      },
+      {
+        "stage": "3_features",
+        "dataset": "hungarian",
+        "seconds": 2.68,
+        "rows": 293,
+        "status": "ok"
+      },
+      {
+        "stage": "4_modelado",
+        "dataset": null,
+        "seconds": 225.98,
+        "rows": 12,
+        "status": "ok"
+      },
+      {
+        "stage": "5_evaluacion",
+        "dataset": null,
+        "seconds": 10.98,
+        "rows": null,
+        "status": "ok"
+      }
+    ]
+  }
+]

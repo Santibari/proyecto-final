@@ -1,0 +1,24 @@
+# Plan de implementación
+PLAN_IMPLEMENTACION.md
+PLAN_IMPLEMENTACION*
+*plan_implementacion*
+
+# Carpeta de Claude
+.claude/
+
+# Variables de entorno y secretos
+.env
+.env.*
+
+# Python / Big Data
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

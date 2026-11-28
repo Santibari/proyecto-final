@@ -1,0 +1,16 @@
+.git
+.env
+.claude
+__pycache__
+*.pyc
+data/bronze
+data/silver
+data/gold
+data/models
+reports
+mlruns
+informe
+docs
+*.docx
+*.pdf
+*.md

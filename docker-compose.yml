@@ -1,0 +1,69 @@
+name: heart-bigdata
+
+services:
+  # Orquestador: UI y API de Prefect -> http://localhost:4200
+  prefect-server:
+    image: prefecthq/prefect:3.1.15-python3.11
+    command: prefect server start --host 0.0.0.0
+    environment:
+      PREFECT_UI_API_URL: http://localhost:4200/api
+      PREFECT_SERVER_ANALYTICS_ENABLED: "false"
+    ports:
+      - "4200:4200"
+    volumes:
+      - prefect-data:/root/.prefect
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:4200/api/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  # Seguimiento de experimentos -> http://localhost:5000
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.17.2
+    command: >
+      mlflow server --host 0.0.0.0 --port 5000
+      --backend-store-uri sqlite:////mlflow/mlflow.db
+      --artifacts-destination /mlflow/artifacts
+    ports:
+      - "5000:5000"
+    volumes:
+      - mlflow-data:/mlflow
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  # Pipeline de datos y modelos (se ejecuta una vez y termina)
+  pipeline:
+    build: .
+    image: heart-bigdata:latest
+    command: python -m src.flow
+    environment:
+      PREFECT_API_URL: http://prefect-server:4200/api
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      SPARK_DRIVER_MEMORY: 2g
+      GIT_PYTHON_REFRESH: quiet
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+    depends_on:
+      prefect-server:
+        condition: service_healthy
+      mlflow:
+        condition: service_healthy
+
+  # Dashboard de resultados -> http://localhost:8501
+  dashboard:
+    image: heart-bigdata:latest
+    command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0 --theme.base light --browser.gatherUsageStats false
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data:ro
+      - ./reports:/app/reports:ro
+
+volumes:
+  prefect-data:
+  mlflow-data:
